@@ -1,0 +1,293 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "BPG Nino Mtavruli", "Noto Sans Georgian", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #555;
+  padding: 40px 20px;
+}
+
+.page-card {
+  max-width: 1100px;
+  margin: 0 auto; 
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 60px;
+}
+
+.logo {
+  position: relative;
+  width: 56px;
+  height: 52px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1;
+  user-select: none;
+}
+
+.logo-light {
+  color: #ffffff;
+}
+
+.logo-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 26px;
+  letter-spacing: 6px;
+}
+
+.logo-w {
+  font-size: 22px;
+}
+
+.logo-mid {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  font-size: 26px;
+}
+
+.logo-bot {
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  font-size: 24px;
+}
+
+.logo-o {
+  font-size: 16px;
+  margin-left: 1px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #000;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.hero {
+  position: relative;
+  margin: 0 60px 60px;
+  height: 440px;
+  background-color: #1a1a1a;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  display: block;
+}
+
+.hero-arrow {
+  position: absolute;
+  bottom: 22px;
+  left: 62%;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 30px;
+  font-weight: 300;
+}
+
+.articles-section {
+  padding: 0 60px 55px;
+}
+
+.latest-section {
+  padding-bottom: 70px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 400;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.article-card {
+  background-color: #fff;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+  height: 200px;
+  background-color: #2a2a2a;
+  overflow: hidden;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  display: block;
+}
+
+.card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-body h3 {
+  font-size: 19px;
+  font-weight: 400;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.card-body p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.more-link {
+  margin-top: auto;
+  align-self: flex-end;
+  text-decoration: none;
+  color: #666;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.more-link:hover {
+  color: #000;
+}
+
+.load-more-wrap {
+  text-align: center;
+  margin-top: 42px;
+}
+
+.load-more {
+  text-decoration: none;
+  color: #777;
+  font-size: 17px;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+
+.load-more:hover {
+  color: #000;
+  border-bottom-color: #777;
+}
+
+.footer {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+  padding: 45px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #d0d0d0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.social-icons a {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #2d2d2d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .header,
+  .articles-section,
+  .footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .hero {
+    margin-left: 24px;
+    margin-right: 24px;
+    height: 300px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header,
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+}
