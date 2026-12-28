@@ -132,8 +132,13 @@ body {
 }
 
 .section-title {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
   font-size: 26px;
-  font-weight: 400;
   color: #777;
   margin-bottom: 30px;
 }
